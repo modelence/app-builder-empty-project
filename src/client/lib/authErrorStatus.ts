@@ -28,6 +28,9 @@ const MESSAGES: Record<string, string> = {
   // An onBeforeSignup hook refused the OAuth signup. Its message arrives only
   // in the untrusted `?error=` text, so show a generic line instead.
   signup_rejected: "We couldn't create an account with this sign-in.",
+  // An onBeforeLogin hook refused the OAuth sign-in. As with signup_rejected,
+  // its message arrives only in the untrusted `?error=` text.
+  login_rejected: "We couldn't sign you in with this account.",
   // Linking a provider requires a signed-in user, and the session was gone.
   not_signed_in: 'Please sign in before linking another account.',
   // The provider account is linked to another user, or a different account of
