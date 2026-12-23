@@ -1,5 +1,5 @@
 import React, { useCallback, useState } from 'react';
-import { getConfig, loginWithPassword, MethodError } from 'modelence/client';
+import { loginWithPassword, MethodError } from 'modelence/client';
 import { Button } from '@/client/components/ui/Button';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/client/components/ui/Card';
 import { Input } from '@/client/components/ui/Input';
@@ -20,9 +20,6 @@ export default function LoginPage() {
 
 function LoginForm() {
   const [unverifiedEmail, setUnverifiedEmail] = useState<string | null>(null);
-  const isSandboxEnv = getConfig('_system.env.type') === 'sandbox';
-  const defaultDemoEmail = isSandboxEnv ? getConfig('example.modelenceDemoUsername') as string | undefined : undefined;
-  const defaultDemoPassword = isSandboxEnv ? getConfig('example.modelenceDemoPassword') as string | undefined : undefined;
 
   const handleSubmit = useCallback(async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -79,7 +76,6 @@ function LoginForm() {
               type="email" 
               name="email" 
               id="email"
-              defaultValue={defaultDemoEmail}
               required
             />
           </div>
@@ -100,7 +96,6 @@ function LoginForm() {
               type="password" 
               name="password" 
               id="password" 
-              defaultValue={defaultDemoPassword}
               required
             />
           </div>

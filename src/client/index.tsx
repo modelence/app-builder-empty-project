@@ -9,14 +9,11 @@ import favicon from './assets/favicon.svg';
 import './index.css';
 import LoadingSpinner from './components/LoadingSpinner';
 import { Seo } from './components/Seo';
-import { useAutoLogin } from './lib/autoLogin';
 import { TooltipProvider } from './components/ui/Tooltip';
 
 const queryClient = new QueryClient();
 
 function App() {
-  useAutoLogin();
-
   return (
     <TooltipProvider delay={150}>
       <Suspense fallback={<LoadingSpinner fullScreen />}>
