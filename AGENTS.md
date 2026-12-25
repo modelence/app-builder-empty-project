@@ -86,8 +86,7 @@ are committed together. All subsequent UI work must follow this style guide.
 │   │   │   ├── TermsPage.tsx
 │   │   │   └── NotFoundPage.tsx
 │   │   ├── lib/
-│   │   │   ├── utils.ts              # Utility functions (cn helper)
-│   │   │   └── autoLogin.ts          # Sandbox auto-login hook
+│   │   │   └── utils.ts              # Utility functions (cn helper)
 │   │   ├── router.tsx                # React Router configuration
 │   │   ├── seo.config.ts             # Single source of truth for site name / <title>
 │   │   ├── index.tsx                 # App entry point
@@ -96,12 +95,10 @@ are committed together. All subsequent UI work must follow this style guide.
 │   │
 │   └── server/                       # Node.js backend
 │       ├── app.ts                    # Server entry point
-│       ├── example/
-│       │   ├── index.ts              # Module definition with queries/mutations
-│       │   ├── db.ts                 # Database schemas
-│       │   └── cron.ts               # Scheduled jobs
-│       └── migrations/
-│           └── createDemoUser.ts     # Seeds the sandbox demo user
+│       └── example/
+│           ├── index.ts              # Module definition with queries/mutations
+│           ├── db.ts                 # Database schemas
+│           └── cron.ts               # Scheduled jobs
 │
 ├── DESIGN.md                         # Design style guide (durable design brief)
 │
